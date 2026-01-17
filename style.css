@@ -1,0 +1,101 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #1e293b, #020617);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.subtitle {
+  color: #38bdf8;
+  margin-top: 10px;
+}
+
+.intro {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+/* ===== SECTIONS ===== */
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #38bdf8;
+  display: inline-block;
+}
+
+/* ===== RESUME ===== */
+.resume article {
+  margin-bottom: 20px;
+}
+
+.resume ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+.resume-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* ===== PROJECTS ===== */
+.project-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #020617;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 280px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* ===== CONTACT ===== */
+.contact p {
+  margin-top: 10px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #020617;
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
